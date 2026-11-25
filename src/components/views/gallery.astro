@@ -1,0 +1,41 @@
+---
+import SectionHeading from "@/components/ui/heading.astro";
+import { screens as images } from "@/common/assets";
+const screens = [
+  { id: "dasbor", tab: "Dasbor & Room", title: "Dasbor & Daftar Room", image: images.dashboard, description: "Ringkasan anggota yang perlu ditagih bulan ini dan status tiap room aktif." },
+  { id: "anggota", tab: "Anggota & Bagi Rata", title: "Anggota & Bagi Rata", image: images.room, description: "Input nama, nomor HP, total iuran, dan hitungan rata otomatis per orang." },
+  { id: "status", tab: "Status & Pengingat WA", title: "Status & Pengingat WA", image: images.status, description: "Checklist status lunas manual dan tombol Ingatkan via tautan wa.me." },
+  { id: "riwayat", tab: "Riwayat Pembayaran", title: "Riwayat Pembayaran", image: images.history, description: "Rekap per periode bulanan tersimpan rapi meski anggota dinonaktifkan." },
+];
+---
+<section class="section preview-section" id="tampilan-aplikasi" aria-label="Tampilan aplikasi TagihIn">
+  <div class="container">
+    <SectionHeading centered={false} eyebrow="PRATINJAU APLIKASI" title="Lihat Langsung Tampilan TagihIn" description="Cuplikan antarmuka aplikasi TagihIn dengan data ilustrasi — menampilkan dasbor room, pengaturan anggota & bagi rata, status pembayaran, serta riwayat bulanan." />
+    <nav class="preview-nav" aria-label="Pilih tampilan aplikasi">
+      {screens.map((screen, i) => <a href={`#preview-${screen.id}`} class:list={["preview-link", { active: i === 0 }]} aria-current={i === 0 ? "true" : undefined}>{`0${i + 1} · ${screen.tab}`}</a>)}
+    </nav>
+    <div class="screens-grid">
+      {screens.map((screen) => <figure class="screen-card" id={`preview-${screen.id}`} tabindex="-1">
+        <div class="phone-frame"><img src={screen.image} alt={`Contoh ${screen.title.toLowerCase()} di TagihIn`} width="212" height="464" loading="lazy" decoding="async" /></div>
+        <figcaption><h3>{screen.title}</h3><p>{screen.description}</p></figcaption>
+      </figure>)}
+    </div>
+  </div>
+</section>
+<script>
+  const links = document.querySelectorAll<HTMLAnchorElement>(".preview-link");
+  links.forEach(link => link.addEventListener("click", event => {
+    const target = document.querySelector<HTMLElement>(link.hash);
+    if (!target) return;
+    event.preventDefault();
+    links.forEach(item => {
+      item.classList.toggle("active", item === link);
+      if (item === link) item.setAttribute("aria-current", "true");
+      else item.removeAttribute("aria-current");
+    });
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "center" });
+    history.replaceState(null, "", link.hash);
+  }));
+</script>
+

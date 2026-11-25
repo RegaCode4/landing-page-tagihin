@@ -1,0 +1,14 @@
+---
+import type { Dictionary } from "@/common/content";
+import FeatureDemo from "@/components/ui/feature-demo.astro";
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+
+---
+<section id="fitur" class="section" aria-labelledby="feature-title">
+  <div class="container features-layout">
+    <div class="features-intro"><p class="eyebrow">{t.features.eyebrow}</p><h2 id="feature-title">{t.features.title}</h2><p class="section-description">{t.features.description}</p></div>
+    <div class="feature-stack">{t.features.items.map(([label,title,description], index) => <article class="feature-card"><div class="feature-copy"><p class="eyebrow">{label}</p><h3>{title}</h3><p>{description}</p></div><FeatureDemo kind={index} /></article>)}</div>
+  </div>
+</section>
+

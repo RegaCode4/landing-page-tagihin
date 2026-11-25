@@ -1,0 +1,60 @@
+---
+import Brand from "@/components/ui/brand.astro";
+import Button from "@/components/ui/button.astro";
+import Icon from "@/components/ui/icon.astro";
+import { site, navigation } from "@/common/site";
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <Brand />
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      {navigation.map(link => <a href={link.href}>{link.label}</a>)}
+    </nav>
+    <div class="header-actions">
+      <a class="login-link" href={site.loginUrl}>Masuk</a>
+      <Button href={site.appUrl}>Mulai Gunakan TagihIn</Button>
+    </div>
+    <button class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-navigation"><Icon name="menu" size={24} /></button>
+    <nav id="mobile-navigation" class="mobile-nav" aria-label="Navigasi mobile" hidden>
+      {navigation.map(link => <a href={link.href}>{link.label}<Icon size={16} /></a>)}
+      <a href={site.loginUrl}>Masuk ke Aplikasi<Icon size={16} /></a>
+      <Button href={site.appUrl}>Mulai Gunakan TagihIn</Button>
+    </nav>
+  </div>
+</header>
+<script>
+  const masthead = document.querySelector<HTMLElement>(".site-header");
+  if (masthead) {
+    new ResizeObserver(() => {
+      document.documentElement.style.setProperty("--masthead-height", `${masthead.offsetHeight}px`);
+    }).observe(masthead);
+  }
+
+  const toggle = document.querySelector<HTMLButtonElement>(".menu-toggle");
+  const menu = document.querySelector<HTMLElement>("#mobile-navigation");
+  if (toggle && menu) {
+    const closeMenu = (restoreFocus = false) => {
+      menu.hidden = true;
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Buka menu navigasi");
+      if (restoreFocus) toggle.focus();
+    };
+    toggle.addEventListener("click", () => {
+      const opening = menu.hidden;
+      menu.hidden = !opening;
+      toggle.setAttribute("aria-expanded", String(opening));
+      toggle.setAttribute("aria-label", opening ? "Tutup menu navigasi" : "Buka menu navigasi");
+    });
+    menu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => closeMenu()));
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && !menu.hidden) closeMenu(true);
+    });
+    document.addEventListener("click", event => {
+      if (event.target instanceof Node && !menu.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+    });
+    window.matchMedia("(min-width: 1100px)").addEventListener("change", event => {
+      if (event.matches) closeMenu();
+    });
+  }
+</script>
+

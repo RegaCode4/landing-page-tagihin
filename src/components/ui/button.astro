@@ -1,0 +1,9 @@
+---
+import Icon from "@/components/ui/icon.astro";
+interface Props { href: string; variant?: "primary" | "secondary" | "inverse" | "outline"; arrow?: boolean; }
+const { href, variant = "primary", arrow = true } = Astro.props;
+---
+<a href={href} class:list={["button", `button--${variant}`, { "button--arrow": arrow }]}>
+  <span><slot /></span>{arrow && <span class="button-icon"><Icon size={20} /></span>}
+</a>
+

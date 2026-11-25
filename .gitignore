@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Astro build and generated files
+dist/
+.astro/
+.vercel/
+
+# Environment variables and secrets
+.env*
+!.env.example
+
+# Test and coverage output
+test-results/
+playwright-report/
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

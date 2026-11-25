@@ -1,0 +1,13 @@
+---
+import type { Dictionary } from "@/common/content";
+import Heading from "@/components/ui/heading.astro";
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+
+---
+<section id="faq" class="section faq-section" aria-label="Pertanyaan umum">
+  <div class="container"><Heading eyebrow={t.faq.eyebrow} title={t.faq.title} />
+    <div class="faq-list">{t.faq.items.map(item => <details open={item.open}><summary>{item.question}<span class="faq-indicator" aria-hidden="true"></span></summary><p>{item.answer}</p></details>)}</div>
+  </div>
+</section>
+

@@ -1,0 +1,14 @@
+---
+import type { Dictionary } from "@/common/content";
+import Heading from "@/components/ui/heading.astro";
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+
+---
+<section class="section use-cases" aria-label="Contoh penggunaan dan ulasan pilot">
+  <div class="container"><Heading eyebrow={t.uses.eyebrow} title={t.uses.title} description={t.uses.description} />
+    <div class="use-grid">{t.uses.items.map(([label,title,body,example]) => <article class="use-card"><p class="eyebrow">{label}</p><h3>{title}</h3><p>{body}</p><p class="use-example">{example}</p></article>)}</div>
+    <aside class="pilot-box"><div class="pilot-top"><h3>Ulasan Pengguna Uji Coba (Pilot)</h3><span class="pending-badge"><span aria-hidden="true">●</span> Menunggu data pilot</span></div><p>Ulasan terverifikasi dari kelompok uji coba TagihIn akan ditampilkan setelah tahap pilot selesai.</p><div class="pilot-slots"><p>Pengalaman penagih iuran kos & kontrakan<span>Menunggu ulasan pengguna</span></p><p>Pengalaman bendahara kelas & komunitas<span>Menunggu ulasan pengguna</span></p></div></aside>
+  </div>
+</section>
+

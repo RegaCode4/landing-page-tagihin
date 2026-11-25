@@ -1,0 +1,15 @@
+---
+interface Props { name?: string; size?: number; }
+const { name = "arrow", size = 20 } = Astro.props;
+const paths: Record<string, string> = {
+  arrow: "M5 12h14m-6-6 6 6-6 6",
+  check: "m5 12 4 4L19 6",
+  eye: "M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12Zm10-3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z",
+  clock: "M12 8v4l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z",
+  chart: "M5 20v-7m7 7V4m7 16V9",
+  spark: "m12 3 3 6 6 3-6 3-3 6-3-6-6-3 6-3Z",
+  menu: "M4 6h16M4 12h16M4 18h16",
+};
+---
+<svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={paths[name] || paths.arrow} /></svg>
+

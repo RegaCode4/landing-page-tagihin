@@ -1,0 +1,10 @@
+---
+import { assets } from "@/common/assets";
+interface Props { footer?: boolean; }
+const { footer = false } = Astro.props;
+---
+<a class="brand" href="#beranda" aria-label={footer ? "TagihIn — kembali ke beranda" : "TagihIn — beranda"}>
+  <img src={assets.logo} alt="" width="39" height="36" />
+  <span>TagihIn</span>
+</a>
+

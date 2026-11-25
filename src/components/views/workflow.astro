@@ -1,0 +1,14 @@
+---
+import type { Dictionary } from "@/common/content";
+import Heading from "@/components/ui/heading.astro";
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+
+---
+<section id="cara-kerja" class="section steps-section" aria-label="Cara kerja TagihIn">
+  <div class="container"><Heading eyebrow={t.workflow.eyebrow} title={t.workflow.title} description={t.workflow.description} />
+    <ol class="five-grid steps-grid">{t.workflow.items.map(([title,body], i) => <li class="info-card"><span class="step-number">0{i+1}</span><h3>{title}</h3><p>{body}</p></li>)}</ol>
+    <div class="flow-note"><span>Catatan alur</span><p>{t.workflow.note}</p></div>
+  </div>
+</section>
+

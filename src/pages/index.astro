@@ -1,0 +1,29 @@
+---
+import { content as t } from "@/common/content";
+import Base from "@/layouts/base.astro";
+import Navbar from "@/components/partials/navbar.astro";
+import Footer from "@/components/partials/footer.astro";
+import Hero from "@/components/views/hero.astro";
+import Features from "@/components/views/features.astro";
+import Benefits from "@/components/views/benefits.astro";
+import Workflow from "@/components/views/workflow.astro";
+import Gallery from "@/components/views/gallery.astro";
+import UseCases from "@/components/views/use-cases.astro";
+import FAQ from "@/components/views/faq.astro";
+import CTA from "@/components/views/cta.astro";
+---
+<Base title={t.meta.title} description={t.meta.description}>
+  <div id="beranda"><Navbar /></div>
+  <main id="konten">
+    <Hero {t} />
+    <Features {t} />
+    <Benefits {t} />
+    <Workflow {t} />
+    <Gallery />
+    <UseCases {t} />
+    <FAQ {t} />
+    <CTA {t} />
+  </main>
+  <Footer />
+</Base>
+

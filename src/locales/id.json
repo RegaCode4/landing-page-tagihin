@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "title": "TagihIn — Kelola Tagihan Kost & Iuran Bersama Tanpa Ribet",
+    "description": "Buat room iuran, bagi nominal otomatis secara rata, catat status lunas, dan siapkan pengingat lewat tautan WhatsApp—semua dalam satu tempat."
+  },
+  "hero": {
+    "title": "Kelola Tagihan Kost & Iuran Bersama Tanpa Ribet",
+    "body": "Buat room iuran, bagi nominal otomatis secara rata, catat status lunas, dan siapkan pengingat lewat tautan WhatsApp—semua dalam satu tempat.",
+    "note": "Untuk penagih iuran · Anggota tidak perlu membuat akun · Pembayaran tetap dilakukan di luar aplikasi"
+  },
+  "features": {
+    "eyebrow": "FITUR UTAMA",
+    "title": "Semua Kebutuhan Iuran, Dalam Satu Tempat",
+    "description": "Mulai dari membuat room, membagi iuran secara rata otomatis, memantau pembayaran, hingga menyiapkan pengingat WhatsApp dalam satu tempat.",
+    "items": [
+      [
+        "01 / ROOM & TAGIHAN",
+        "Kelola Room & Tagihan",
+        "Buat room iuran bulanan, tentukan nominal dan jatuh tempo, lalu masukkan anggota dengan nama dan nomor HP."
+      ],
+      [
+        "02 / PEMBAYARAN & RIWAYAT",
+        "Pantau Status & Riwayat Bulanan",
+        "Centang status lunas tiap anggota setiap periode bulan dan simpan riwayat pembayaran rapi tanpa catatan terpisah."
+      ],
+      [
+        "03 / PENGINGAT WHATSAPP",
+        "Draf Pengingat Tautan wa.me",
+        "Siapkan pesan pengingat tagihan tanpa mengetik ulang. Buka tautan wa.me dan kirim langsung lewat WhatsApp penagih."
+      ]
+    ]
+  },
+  "benefits": {
+    "eyebrow": "KEUNGGULAN TAGIHIN",
+    "title": "Urusan Bersama, Jadi Lebih Mudah",
+    "description": "Kelola tagihan dan iuran dengan lebih teratur, transparan, dan praktis tanpa harus mengandalkan catatan yang tersebar.",
+    "items": [
+      [
+        "Lebih Terorganisir",
+        "Kelola room, tagihan, dan kebutuhan iuran bulanan dalam satu tempat."
+      ],
+      [
+        "Transparansi Bersama",
+        "Pembagian nominal per orang dan status lunas tercatat jelas setiap periode."
+      ],
+      [
+        "Hemat Waktu",
+        "Kurangi kerepotan menghitung manual dan mengetik ulang pesan penagihan satu per satu."
+      ],
+      [
+        "Mudah Dipantau",
+        "Ringkasan siapa yang sudah dan belum bayar tampil terstruktur lengkap dengan riwayat bulan sebelumnya."
+      ],
+      [
+        "Praktis Digunakan",
+        "Antarmuka sederhana langsung di browser. Anggota tidak perlu mengunduh aplikasi atau membuat akun."
+      ]
+    ]
+  },
+  "workflow": {
+    "eyebrow": "CARA KERJA",
+    "title": "Lima Langkah Sederhana Kelola Iuran",
+    "description": "Alur ringkas dari membuat room hingga menyiapkan pengingat WhatsApp, dirancang khusus untuk memudahkan penagih iuran rutin.",
+    "items": [
+      [
+        "Buat Akun & Room Iuran",
+        "Masuk dengan email dan kata sandi, lalu buat room baru lengkap dengan nama iuran, tanggal jatuh tempo, dan info pembayaran."
+      ],
+      [
+        "Tambah Anggota & Nominal",
+        "Masukkan nama dan nomor HP anggota serta tentukan total nominal iuran bulanan. Anggota tidak perlu membuat akun."
+      ],
+      [
+        "Bagi Rata Otomatis Tiap Periode",
+        "Setiap bulan berjalan, TagihIn otomatis membentuk periode baru dan membagi total nominal secara merata dalam bilangan bulat rupiah."
+      ],
+      [
+        "Pantau & Catat Status Pembayaran",
+        "Anggota membayar langsung di luar aplikasi (transfer atau tunai), lalu penagih menandai status lunas dan memantau riwayat per bulan."
+      ],
+      [
+        "Siapkan Pengingat Tautan WhatsApp",
+        "Klik tombol Ingatkan pada anggota yang belum lunas untuk membuka draf pesan via tautan wa.me, lalu kirim langsung dari WhatsApp Anda."
+      ]
+    ],
+    "note": "Uang tidak melewati sistem TagihIn. Status lunas dicatat manual oleh penagih dan pengingat dikirim melalui WhatsApp penagih sendiri."
+  },
+  "uses": {
+    "eyebrow": "CONTOH PENGGUNAAN & ULASAN PILOT",
+    "title": "Cocok untuk Berbagai Iuran Rutin Bersama",
+    "description": "Contoh skenario penggunaan TagihIn di lingkungan nyata. Ulasan pengguna terverifikasi akan ditambahkan setelah tahap uji coba (pilot) selesai.",
+    "items": [
+      [
+        "SKENARIO 01 · KOS & KONTRAKAN",
+        "Patungan WiFi & Listrik Bersama",
+        "Koordinator kos membagi tagihan WiFi bulanan secara rata dan langsung melihat siapa penghuni yang belum lunas sebelum tanggal jatuh tempo.",
+        "Ilustrasi: Rp140.000/bln · 4 penghuni · Rp35.000/orang"
+      ],
+      [
+        "SKENARIO 02 · KEBUTUHAN HARIAN KONTRAKAN",
+        "Kas Galon, Gas & Kebersihan",
+        "Riwayat iuran rutin kontrakan tersimpan per bulan sehingga tidak ada kebingungan saat ada teman yang pindah atau baru masuk.",
+        "Ilustrasi: Rp180.000/bln · 6 penghuni · Rp30.000/orang"
+      ],
+      [
+        "SKENARIO 03 · KELAS & ORGANISASI KAMPUS",
+        "Kas Kelas & Komunitas Mahasiswa",
+        "Bendahara mencatat pembayaran anggota tanpa menyuruh seluruh kelas mendaftar akun. Cukup kirim pengingat lewat tautan WhatsApp.",
+        "Ilustrasi: Rp250.000/bln · 25 anggota · Rp10.000/orang"
+      ],
+      [
+        "SKENARIO 04 · LINGKUNGAN WARGA / RT",
+        "Iuran Kebersihan & Keamanan Rutin",
+        "Pengurus lingkungan dapat merekap pembayaran bulanan secara konsisten dan mengecek periode bulan sebelumnya kapan saja.",
+        "Ilustrasi: Rp300.000/bln · 15 rumah · Rp20.000/rumah"
+      ]
+    ]
+  },
+  "faq": {
+    "eyebrow": "PERTANYAAN UMUM · FAQ",
+    "title": "Hal yang Sering Ditanyakan",
+    "items": [
+      {
+        "question": "Apa itu TagihIn?",
+        "answer": "TagihIn adalah aplikasi web untuk penagih iuran bersama (seperti kos, kontrakan, kelas, atau warga). Penagih dapat membuat room, memasukkan anggota, membagi nominal iuran bulanan secara rata otomatis, mencatat status lunas, dan menyiapkan pengingat lewat tautan WhatsApp.",
+        "open": true
+      },
+      {
+        "question": "Siapa yang dapat menggunakan TagihIn?",
+        "answer": "TagihIn dapat digunakan oleh penagih iuran rutin, seperti koordinator kos atau kontrakan, bendahara kelas dan komunitas, serta pengurus lingkungan warga.",
+        "open": false
+      },
+      {
+        "question": "Apakah anggota iuran harus membuat akun?",
+        "answer": "Tidak. Hanya penagih yang perlu membuat akun. Penagih cukup memasukkan nama dan nomor HP anggota untuk mengelola iuran dalam room.",
+        "open": false
+      },
+      {
+        "question": "Bagaimana pembagian nominal iuran dilakukan?",
+        "answer": "Total nominal iuran bulanan dibagi secara rata berdasarkan anggota aktif, dalam bilangan bulat rupiah. Setiap bulan, TagihIn membentuk periode baru untuk pencatatan pembayaran.",
+        "open": false
+      },
+      {
+        "question": "Apakah pembayaran dilakukan langsung melalui TagihIn?",
+        "answer": "Tidak. Uang tidak melewati sistem TagihIn. Anggota membayar di luar aplikasi melalui transfer atau tunai sesuai info pembayaran room, lalu penagih menandai status lunas secara manual.",
+        "open": true
+      },
+      {
+        "question": "Bagaimana pengingat WhatsApp bekerja?",
+        "answer": "Tombol Ingatkan membuka tautan wa.me dengan draf pesan berisi informasi tagihan. Penagih meninjau lalu mengirim pesan melalui WhatsApp sendiri. Pesan tidak dikirim otomatis oleh TagihIn.",
+        "open": false
+      }
+    ]
+  },
+  "cta": {
+    "title": "Rapikan Iuran Bersama Mulai Bulan Ini.",
+    "body": "Buat room pertama Anda, bagi tagihan otomatis secara rata, dan pantau status lunas tanpa catatan yang tercecer di chat grup."
+  }
+}

@@ -1,0 +1,22 @@
+---
+import type { Dictionary } from "@/common/content";
+import Button from "@/components/ui/button.astro";
+import { site } from "@/common/site";
+import { assets } from "@/common/assets";
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-content">
+    <h1 id="hero-title">{t.hero.title}</h1>
+    <p class="hero-description">{t.hero.body}</p>
+    <div class="cta-row"><Button href={site.appUrl}>Mulai Gunakan TagihIn</Button><Button href="#cara-kerja" variant="secondary">Lihat Cara Kerja</Button></div>
+    <p class="hero-note">{t.hero.note}</p>
+  </div>
+  <div class="hero-stage">
+    <img class="hero-backdrop" src={assets.backdrop} width="2048" height="1374" alt="" fetchpriority="high" />
+    <img class="hero-phones" src={assets.hero} srcset={`${assets.heroSmall} 700w, ${assets.hero} 1400w`} sizes="(min-width: 650px) and (max-height: 510px) 50vw, (max-width: 900px) 100vw, 900px" width="700" height="480" alt="Dua ponsel menampilkan daftar room dan dasbor iuran TagihIn" fetchpriority="high" />
+  </div>
+</section>
+

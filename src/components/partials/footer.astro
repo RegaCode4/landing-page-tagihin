@@ -1,0 +1,16 @@
+---
+import Brand from "@/components/ui/brand.astro";
+import { navigation, site } from "@/common/site";
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><Brand footer /><p>Aplikasi web untuk penagih iuran bersama: bagi rata otomatis, catat status lunas, dan siapkan draf pengingat lewat tautan WhatsApp.</p></div>
+      <nav aria-label="Navigasi footer"><h2>Navigasi halaman</h2><a href="#beranda">Beranda</a>{navigation.map(link => <a href={link.href}>{link.label}</a>)}</nav>
+      <nav aria-label="Aplikasi web"><h2>Aplikasi web</h2><a href={site.appUrl}>Mulai Gunakan TagihIn ↗</a><a href={site.loginUrl}>Masuk ke Aplikasi</a><a href={site.privacyUrl}>Kebijakan Privasi</a></nav>
+      <div class="footer-pending"><h2>Informasi lainnya</h2><p>Ketentuan layanan, kontak dukungan, dan media sosial akan ditambahkan setelah tersedia.</p></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 TagihIn · Proyek Kewirausahaan — Adip Habibullah</p><a href="#beranda">Kembali ke atas ↑</a></div>
+  </div>
+</footer>
+

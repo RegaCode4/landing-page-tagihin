@@ -1,0 +1,51 @@
+---
+import "@fontsource-variable/plus-jakarta-sans";
+import "@fontsource-variable/inter";
+import "@/styles/global.css";
+import { site } from "@/common/site";
+
+interface Props { title: string; description: string; }
+const { title, description } = Astro.props;
+const canonicalUrl = new URL("/", site.landingUrl).href;
+const socialImage = new URL("/images/hero-phones.webp", site.landingUrl).href;
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "@id": `${canonicalUrl}#website`, name: "TagihIn", url: canonicalUrl, inLanguage: "id-ID" },
+    { "@type": "SoftwareApplication", "@id": `${canonicalUrl}#application`, name: "TagihIn", applicationCategory: "BusinessApplication", operatingSystem: "Web", description, url: site.appUrl, inLanguage: "id-ID", offers: { "@type": "Offer", price: "0", priceCurrency: "IDR" } },
+    { "@type": "WebPage", "@id": `${canonicalUrl}#webpage`, name: title, description, url: canonicalUrl, inLanguage: "id-ID", isPartOf: { "@id": `${canonicalUrl}#website` }, about: { "@id": `${canonicalUrl}#application` } }
+  ]
+};
+---
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="application-name" content="TagihIn" />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta name="theme-color" content="#15181d" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TagihIn" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:width" content="900" />
+    <meta property="og:image:height" content="600" />
+    <meta property="og:image:alt" content="Pratinjau aplikasi TagihIn untuk mengelola tagihan dan iuran bersama" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage} />
+    <meta name="twitter:image:alt" content="Pratinjau aplikasi TagihIn untuk mengelola tagihan dan iuran bersama" />
+    <meta property="og:locale" content="id_ID" />
+    <link rel="icon" type="image/png" href="/images/logo.png" />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+    <title>{title}</title>
+  </head>
+  <body><a class="skip-link" href="#konten">Lewati ke konten utama</a><slot /></body>
+</html>
+

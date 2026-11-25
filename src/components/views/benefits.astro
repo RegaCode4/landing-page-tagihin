@@ -1,0 +1,14 @@
+---
+import type { Dictionary } from "@/common/content";
+import Heading from "@/components/ui/heading.astro";
+import Icon from "@/components/ui/icon.astro";
+interface Props { t: Dictionary }
+const { t } = Astro.props;
+const icons = ["check", "eye", "clock", "chart", "spark"];
+---
+<section class="section benefits-section" aria-label="Keunggulan TagihIn">
+  <div class="container"><Heading eyebrow={t.benefits.eyebrow} title={t.benefits.title} description={t.benefits.description} />
+    <div class="five-grid">{t.benefits.items.map(([title, body], i) => <article class="info-card"><span class="icon-circle"><Icon name={icons[i]} size={24} /></span><h3>{title}</h3><p>{body}</p></article>)}</div>
+  </div>
+</section>
+
