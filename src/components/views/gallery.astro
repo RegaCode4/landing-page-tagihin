@@ -23,6 +23,8 @@ const screens = [
   </div>
 </section>
 <script>
+  import Lenis from "lenis";
+
   const links = document.querySelectorAll<HTMLAnchorElement>(".preview-link");
   links.forEach(link => link.addEventListener("click", event => {
     const target = document.querySelector<HTMLElement>(link.hash);
@@ -34,7 +36,12 @@ const screens = [
       else item.removeAttribute("aria-current");
     });
     target.focus({ preventScroll: true });
-    target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "center" });
+    const lenis = Lenis.get(document.documentElement);
+    if (lenis) {
+      lenis.scrollTo(target, { offset: Math.min(-24, -(window.innerHeight - target.offsetHeight) / 2) });
+    } else {
+      target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "center" });
+    }
     history.replaceState(null, "", link.hash);
   }));
 </script>

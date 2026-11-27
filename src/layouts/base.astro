@@ -1,6 +1,7 @@
 ---
 import "@fontsource-variable/plus-jakarta-sans";
 import "@fontsource-variable/inter";
+import "lenis/dist/lenis.css";
 import "@/styles/global.css";
 import { site } from "@/common/site";
 
@@ -46,6 +47,12 @@ const structuredData = {
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
     <title>{title}</title>
   </head>
-  <body><a class="skip-link" href="#konten">Lewati ke konten utama</a><slot /></body>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+    <slot />
+    <script>
+      import "@/common/animations";
+    </script>
+  </body>
 </html>
 
