@@ -1,0 +1,53 @@
+{
+  "totalHeight": 8089,
+  "sections": {
+    "features": {
+      "x": 0,
+      "y": 900,
+      "width": 1440,
+      "height": 1033
+    },
+    "benefits": {
+      "x": 0,
+      "y": 1933,
+      "width": 1440,
+      "height": 826
+    },
+    "workflow": {
+      "x": 0,
+      "y": 2759,
+      "width": 1440,
+      "height": 941
+    },
+    "gallery": {
+      "x": 0,
+      "y": 3700,
+      "width": 1440,
+      "height": 1092
+    },
+    "usecases": {
+      "x": 0,
+      "y": 4792,
+      "width": 1440,
+      "height": 1231
+    },
+    "faq": {
+      "x": 0,
+      "y": 6023,
+      "width": 1440,
+      "height": 977
+    },
+    "cta": {
+      "x": 120,
+      "y": 7096,
+      "width": 1200,
+      "height": 519
+    },
+    "footer": {
+      "x": 0,
+      "y": 7710,
+      "width": 1440,
+      "height": 379
+    }
+  }
+}

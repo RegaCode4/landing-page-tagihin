@@ -1,0 +1,29 @@
+{
+  "redirects": [
+    {
+      "source": "/email-password",
+      "destination": "https://app.tagihin.my.id/email-password",
+      "permanent": true
+    },
+    {
+      "source": "/dashboard",
+      "destination": "https://app.tagihin.my.id/dashboard",
+      "permanent": true
+    },
+    {
+      "source": "/dashboard/:path*",
+      "destination": "https://app.tagihin.my.id/dashboard/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kebijakan-privasi",
+      "destination": "https://app.tagihin.my.id/kebijakan-privasi",
+      "permanent": true
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://app.tagihin.my.id/api/:path*",
+      "permanent": true
+    }
+  ]
+}

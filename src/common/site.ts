@@ -1,4 +1,4 @@
-const configuredAppUrl = import.meta.env.PUBLIC_APP_URL || "https://tagihin.my.id";
+const configuredAppUrl = import.meta.env.PUBLIC_APP_URL || "https://app.tagihin.my.id";
 const appUrl = new URL(configuredAppUrl);
 
 if (!["https:", "http:"].includes(appUrl.protocol)) {

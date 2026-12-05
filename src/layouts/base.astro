@@ -7,14 +7,18 @@ import { site } from "@/common/site";
 
 interface Props { title: string; description: string; }
 const { title, description } = Astro.props;
-const canonicalUrl = new URL("/", site.landingUrl).href;
-const socialImage = new URL("/images/hero-phones.webp", site.landingUrl).href;
+const siteOrigin = Astro.site ?? new URL(site.landingUrl);
+const homeUrl = new URL("/", siteOrigin).href;
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).href;
+const socialImage = new URL("/images/hero-phones.webp", siteOrigin).href;
+const logoImage = new URL("/images/logo.png", siteOrigin).href;
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "@id": `${canonicalUrl}#website`, name: "TagihIn", url: canonicalUrl, inLanguage: "id-ID" },
-    { "@type": "SoftwareApplication", "@id": `${canonicalUrl}#application`, name: "TagihIn", applicationCategory: "BusinessApplication", operatingSystem: "Web", description, url: site.appUrl, inLanguage: "id-ID", offers: { "@type": "Offer", price: "0", priceCurrency: "IDR" } },
-    { "@type": "WebPage", "@id": `${canonicalUrl}#webpage`, name: title, description, url: canonicalUrl, inLanguage: "id-ID", isPartOf: { "@id": `${canonicalUrl}#website` }, about: { "@id": `${canonicalUrl}#application` } }
+    { "@type": "Organization", "@id": `${homeUrl}#organization`, name: "TagihIn", url: homeUrl, logo: logoImage },
+    { "@type": "WebSite", "@id": `${homeUrl}#website`, name: "TagihIn", url: homeUrl, inLanguage: "id-ID", publisher: { "@id": `${homeUrl}#organization` } },
+    { "@type": "SoftwareApplication", "@id": `${homeUrl}#application`, name: "TagihIn", applicationCategory: "BusinessApplication", operatingSystem: "Web", description, url: site.appUrl, image: socialImage, inLanguage: "id-ID", publisher: { "@id": `${homeUrl}#organization` }, offers: { "@type": "Offer", price: "0", priceCurrency: "IDR" } },
+    { "@type": "WebPage", "@id": `${canonicalUrl}#webpage`, name: title, description, url: canonicalUrl, inLanguage: "id-ID", isPartOf: { "@id": `${homeUrl}#website` }, about: { "@id": `${homeUrl}#application` } }
   ]
 };
 ---

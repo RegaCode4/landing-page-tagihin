@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /email-password
-Disallow: /dashboard/
-Disallow: /api/
-Sitemap: https://tagihin.my.id/sitemap.xml
+
+Sitemap: https://tagihin.my.id/sitemap-index.xml
